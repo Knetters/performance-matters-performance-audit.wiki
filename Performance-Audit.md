@@ -22,14 +22,14 @@ Hoe te verbeteren: optimaliseer de grootte van afbeeldingen, combineer en compri
 Wat meet het: de tijd die een pagina blokkeert door hoofdthreadactiviteiten uit te voeren.
 Hoe te verbeteren: minimaliseer het aantal en de grootte van scripts en resources die de hoofdthread van de browser blokkeren.
 
-## Opportunities:
+## Opportunities
 Verminder het aantal HTTP-verzoeken door bronnen samen te voegen.
 Maak gebruik van browser caching om herhaalde verzoeken te verminderen.
 Minimaliseer CSS en JavaScript om de paginasnelheid te verbeteren.
 
-## Diagnostics:
+## Diagnostics
 Gebruik efficiëntere afbeeldingsindelingen om de paginagrootte te verminderen.
 Verminder de grootte van de JS- en CSS-bronnen om de paginasnelheid te verbeteren.
 
-## Conclusie:
+## Conclusie
 Over het algemeen presteert de website van Mediamarkt redelijk goed, maar er zijn nog verbeterpunten om de laadtijd te optimaliseren en de paginasnelheid te verbeteren. Er zijn kansen om het aantal verzoeken te verminderen, bronnen samen te voegen en efficiëntere indelingen voor afbeeldingen te gebruiken. Het minimaliseren van CSS en JavaScript-bestanden kan ook helpen om de paginasnelheid te verbeteren.
