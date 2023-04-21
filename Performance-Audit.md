@@ -12,7 +12,7 @@ Hoe te verbeteren: geef afbeeldingen en video's vaste afmetingen en zorg voor ee
 
 ## First Contentful Paint (FCP) 1,1s
 Wat meet het: de tijd vanaf het laden van de pagina tot het verschijnen van het eerste zichtbare element op het scherm.
-Hoe te verbeteren: minimaliseer het aantal onnodige verzoeken en scripts die de laadsnelheid vertragen.
+Hoe te verbeteren: minimaliseer het aantal onnodige verzoeken en scripts die de laadsnelheid vertragen. Je kan door midden van `<script src="demo_defer.js" defer></script>` scripts aan het begin van de pagina zodat dat niet achteraf moet gebeuren.
 
 ## Speed Index (SI) 2,0s
 Wat meet het: de algehele snelheid van het laden van de pagina.
